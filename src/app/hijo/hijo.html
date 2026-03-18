@@ -1,0 +1,7 @@
+<form [formGroup]="miForm" (ngSubmit)="enviar()">
+  <input type="text" formControlName="nombre" placeholder="Nombre Item">
+  <div *ngIf="miForm.get('nombre')?.errors?.['required'] && miForm.get('nombre')?.touched">Requerido</div>
+  <button type="submit" [disabled]="miForm.invalid">Agregar</button>
+</form>
+
+<p ngNonBindable>Ejemplo de llaves: {{ }}</p>

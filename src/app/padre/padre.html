@@ -1,0 +1,9 @@
+<div class="container">
+  <app-hijo (itemAgregado)="manejarNuevoItem($event)"></app-hijo>
+  <hr>
+  <div *ngFor="let item of items$ | async" class="item-card">
+    <p><strong>{{ item.nombre }}</strong> | Votos: {{ item.votos }}</p>
+    <button (click)="votar(item.id, 1)">Voto +</button>
+    <button (click)="votar(item.id, -1)">Voto -</button>
+  </div>
+</div>
